@@ -1,5 +1,7 @@
 # voidbot
 
+(Please note this bot is not actively maintained any more, even though it is still online for now.)
+
 Public files for the Void discord bot.
 
 Void is a small self-care and venting bot.
@@ -17,8 +19,3 @@ If you'd like to test the bot first, please join the support server below. The b
 The support server for this bot is at https://discord.gg/ZAdZEmM6DW.
 
 Thank you!
-
-<details>
-<summary>(internal CCID)</summary>
-CCID.03.03.JS.void.0&SY-1&N
-</details>
